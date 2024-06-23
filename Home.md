@@ -4,6 +4,8 @@
 
 - deployment/hosting
 - unit tests
+- description
+- README documentation
 
 ## Frontend
 
